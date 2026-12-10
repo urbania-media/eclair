@@ -11,7 +11,7 @@
 # when one of these versions changes. audiowaveform and whisper.cpp are built from pinned sources,
 # checked against their SHA-256.
 
-FROM node:24.22.0-trixie-slim@sha256:7f486cabe892bff8fef04c0f7da8dba84a560be3e4e2740b7a86afc57ebec315 AS node
+FROM node:24.23.0-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143 AS node
 
 FROM node AS build-base
 
